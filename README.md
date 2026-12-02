@@ -1,27 +1,34 @@
-# NumPy Image Array Analyzer
+# 🚀 AI Industrial Vision Inspector
 
-## 🚀 The Master Project: AI Industrial Vision Inspector
-This repository is **Phase 1** of my 6-month roadmap to build a professional AI Industrial Vision Inspector for my Master's degree portfolio. 
+## 📌 Project Overview
+This repository is a 6-month academic and engineering project to build a professional, research-grade AI Industrial Vision Inspector for my Master's degree portfolio. 
 
 The final system will use Deep Learning (PyTorch, PatchCore, YOLO) and Software Engineering (FastAPI, SQLite, Streamlit) to detect visual defects in manufactured products using the MVTec AD dataset.
 
-## 📌 About This Repository
-Before feeding images to an AI model, we must understand how computers see them. Images are simply 3D NumPy arrays (Height x Width x Color Channels). 
+## 🗺️ Project Timeline & Phases (24 Weeks)
+- [x] **Phase 1: Fundamentals & Literature Review (Weeks 1–6)**
+  - Learning: NumPy, Pandas, OpenCV, PyTorch basics.
+  - Research: Reading ~60 papers on Anomaly Detection (PatchCore), Object Detection (YOLO), and industrial datasets.
+- [ ] **Phase 2: Problem Statement (Week 7)**
+  - Formulating the exact research gap based on the literature review.
+- [ ] **Phase 3: System Design (Week 8)**
+  - Creating UML diagrams, architecture flowcharts, DB schemas, and API endpoint designs.
+- [ ] **Phase 4: Implementation (Weeks 9–16)**
+  - Model training (PatchCore & YOLOv8), FastAPI backend, SQLite database, and Streamlit dashboard.
+- [ ] **Phase 5: SDLC Testing (Weeks 17–21)**
+  - Smoke Testing (basic functionality), Regression Testing (no broken features), Deployment Testing (edge cases), and A/B Testing (YOLO vs. PatchCore).
+- [ ] **Phase 6: Maintenance & Portfolio (Weeks 22–24)**
+  - Maintenance plan, final research paper (Abstract, Methodology, Results), and GitHub portfolio finalization.
 
-This repository serves as proof of my foundational knowledge in NumPy and image array manipulation. It simulates the exact preprocessing pipeline required for industrial computer vision.
-
-## 🧠 Concepts Demonstrated
-- **Array Creation & Attributes:** Understanding shapes, dimensions, and sizes.
-- **Data Types (`uint8` vs `float32`):** Proving why image math must be done in `float32` to prevent the `uint8` overflow trap (where 250 + 10 becomes 4).
-- **Safe Image Brightening:** Using `astype(np.int32)` and `np.clip()` to brighten images without data corruption.
-- **Min-Max Normalization:** Stretching image contrast to a 0.0 to 1.0 range, which is required for AI models.
-- **Image Slicing:** Extracting "Regions of Interest" (cropping).
-- **Statistical Analysis:** Calculating `min`, `max`, `mean`, and `std` to determine image contrast and brightness.
+## 📂 Repository Structure
+- `week01_numpy/`: Image array manipulation, data types, and statistics.
+- `week02_pandas/`: Data analysis scripts for loading and filtering industrial inspection data.
+- *(More folders will be added as the roadmap progresses...)*
 
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/numpy-image-array-analyzer.git
+   git clone https://github.com/YAHIA-ERRAMI-2001/numpy-image-array-analyzer.git
    ```
 
 2. Install dependencies:
@@ -29,10 +36,7 @@ This repository serves as proof of my foundational knowledge in NumPy and image 
    pip install -r requirements.txt
    ```
 
-3. Run the script:
+3. Run any specific week's script. For example:
    ```bash
-   python analyzer.py
+   python week01_numpy/analyzer.py
    ```
-
-## 🔮 Next Steps
-Moving on to **Week 2: Pandas** to analyze the MVTec AD dataset (CSV parsing, data filtering, and grouping).
